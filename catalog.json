@@ -1,0 +1,28 @@
+{
+  "catalogVersion": 1,
+  "updated": "2026-12-04",
+  "apps": [
+    {
+      "id": "vacuumtube",
+      "name": "VacuumTube",
+      "category": "video",
+      "tagline": "YouTube's TV interface as an app, with an ad blocker",
+      "description": "VacuumTube wraps the version of YouTube made for TVs and consoles into a desktop app. Everything works with a controller: browsing, search, playback.",
+      "color": "#d92b2b",
+      "icon": "icons/vacuumtube.svg",
+      "screenshots": [],
+      "license": "MIT",
+      "repo": "shy1132/VacuumTube",
+      "website": "https://github.com/shy1132/VacuumTube",
+      "version": "2.1.1",
+      "installer": {
+        "url": "https://github.com/shy1132/VacuumTube/releases/download/v2.1.1/VacuumTube-Setup.exe",
+        "sha256": "bb9299b7712a2d1d32c02e1165e3a6776cfa2e80dfa05e098049892decac7b1d",
+        "size": 241085193,
+        "type": "nsis",
+        "scope": "user"
+      },
+      "exe": "%LOCALAPPDATA%\\Programs\\vacuumtube\\VacuumTube.exe"
+    }
+  ]
+}

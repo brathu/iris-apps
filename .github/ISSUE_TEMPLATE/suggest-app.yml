@@ -1,0 +1,36 @@
+name: Suggest an app
+description: An open source app that works fully with a controller
+title: "App: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Please check the rules in the README first: open source, full controller support, an official Windows installer in the project's own GitHub release.
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository of the app
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [video, music, streaming, social, tools]
+    validations:
+      required: true
+  - type: textarea
+    id: controller
+    attributes:
+      label: How well does it work with a controller?
+      description: Everything from the first start to daily use has to work without a mouse or keyboard. What did you try?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful on a TV?
+    validations:
+      required: false
